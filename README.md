@@ -1,20 +1,23 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+📊 Shaxsiy Moliya va Analytics Dashboard
+📌 Loyiha haqida
 
-# Run and deploy your AI Studio app
+Ushbu loyiha foydalanuvchining kundalik moliyaviy kirim va chiqimlarini boshqarish, ularni tahlil qilish va statistik ko‘rinishda taqdim etish uchun yaratiladi. Dashboard orqali foydalanuvchi o‘z xarajatlarini kategoriyalar bo‘yicha kuzatishi, oylik hisobotlarni ko‘rishi va moliyaviy odatlarini yaxshilashi mumkin.
 
-This contains everything you need to run your app locally.
+Loyiha davomida siz React’da state management, data visualization va performance optimization kabi muhim tushunchalarni amaliyotda o‘rganasiz.
 
-View your app in AI Studio: https://ai.studio/apps/65bd4bbe-2b1d-45be-be98-56fcff2dc937
-
-## Run Locally
-
-**Prerequisites:**  Node.js
-
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+🚀 Asosiy imkoniyatlar
+➕ Kirim va chiqim qo‘shish
+🗂 Xarajatlarni kategoriyalar bo‘yicha filtrlash
+📅 Oylik va haftalik statistikalar
+📊 Grafik va diagrammalar orqali analiz
+💾 Ma’lumotlarni Local Storage’da saqlash
+🔍 Qidiruv va filterlash tizimi
+🌙 Responsive va zamonaviy UI
+🛠 Ishlatiladigan texnologiyalar
+React.js
+Tailwind CSS
+Recharts yoki D3.js
+React Hooks
+useMemo
+Custom Hooks
+Local Storage API
